@@ -24,4 +24,4 @@ The Voter System is a web-based application designed to manage voter information
 5. Open the project in your browser using localhost.
 
 ## Author
-BCA Graduate | 2026
+amiroddin jagirdar 
